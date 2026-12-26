@@ -63,7 +63,7 @@ ESP32-8048S050C is a fit-check variant only and is not part of this release, but
 
 - [ARCI](https://github.com/stianeklund/ARCI) — firmware and CAT command router
 - [ARCI-PCB](https://github.com/stianeklund/ARCI-PCB) — controller PCB
-- [RemoteRadioDisplay](https://github.com/stianeklund/RemoteRadioDisplay) — display firmware
+- [ARCI-Display](https://github.com/stianeklund/ARCI-Display) — display firmware
 
 ## License
 
